@@ -227,6 +227,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 - [Dependency-Track (OWASP)](https://github.com/DependencyTrack/dependency-track) - Continuous SBOM-based component analysis platform with policy engine and VEX support. *Apache-2.0.*
 - [Grype](https://github.com/anchore/grype) - CVE scanner that consumes CycloneDX and SPDX SBOMs. *Apache-2.0.*
 - [Sapper](https://github.com/Perruer/sapper) - Builds one dependency graph from the CycloneDX and SPDX SBOMs of all products and OSV advisories, and reports which products each vulnerability reaches, with actively exploited ones (CISA KEV) first and OpenVEX statements applied. Supports the vulnerability-handling requirements of Annex I Part II and triage for Art. 14 reporting of actively exploited vulnerabilities. *Apache-2.0.*
+- [SBOM Signal exploited vulnerability check](https://github.com/cra-alerts-service/sbom-signal-action) - GitHub Action that checks a CycloneDX or SPDX SBOM (or one it generates with Syft) against the CISA KEV and ENISA EUVD lists of actively exploited vulnerabilities, the trigger of the Art. 14 reporting duty; writes the result to the job summary and can fail the build. *MIT.*
 - [Secvisogram](https://github.com/secvisogram/secvisogram) - CSAF v2.0 advisory editor mapping to prEN 40000-1-3 `[RLS-2-RQ-03-RE]`; maintained with BSI involvement. *MIT.*
 
 *Firmware and binary analysis (IoT / embedded):*
@@ -243,6 +244,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 - [FOSSA](https://fossa.com/) - Software composition analysis combining licence compliance with SBOM generation. *Commercial.*
 - [Insignary Clarity](https://www.insignary.com/) - Binary-level fingerprinting without source-code access. *Commercial.*
 - [Mend](https://www.mend.io/) - Binary hash matching, policy engine, and vulnerability management. *Commercial.*
+- [SBOM Signal](https://sbomsignal.com/tools/) - Free browser tools that check a CycloneDX or SPDX SBOM, or a lockfile, against the CISA KEV and ENISA EUVD lists of exploited vulnerabilities and draft the Article 14 early warning; only package names and versions go to OSV.dev. Also a reporting deadline calculator and a CRA applicability check. *Free tools; hosted service in preparation.*
 - [Snyk](https://snyk.io/) - Developer-centric SCA with SBOM export and vulnerability detection. *Commercial.*
 
 ### Coordinated Vulnerability Disclosure
