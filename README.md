@@ -1,7 +1,6 @@
 # Awesome CRA Compliance [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of resources for the EU **Cyber Resilience Act** — Regulation (EU) 2024/2847 — covering the regulation itself, harmonised standards, conformity assessment, vuln<img width="1512" height="982" alt="image" src="https://github.com/user-attachments/assets/fd005ce6-6eb4-466a-a171-be30fb78dcb1" />
-erability handling, sector-specific guidance, research, tools, and community projects.
+> A curated list of resources for the EU **Cyber Resilience Act** — Regulation (EU) 2024/2847 — covering the regulation itself, harmonised standards, conformity assessment, vulnerability handling, sector-specific guidance, research, tools, and community projects.
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
