@@ -1,6 +1,7 @@
 # Awesome CRA Compliance [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of resources for the EU **Cyber Resilience Act** — Regulation (EU) 2024/2847 — covering the regulation itself, harmonised standards, conformity assessment, vulnerability handling, sector-specific guidance, research, tools, and community projects.
+> A curated list of resources for the EU **Cyber Resilience Act** — Regulation (EU) 2024/2847 — covering the regulation itself, harmonised standards, conformity assessment, vuln<img width="1512" height="982" alt="image" src="https://github.com/user-attachments/assets/fd005ce6-6eb4-466a-a171-be30fb78dcb1" />
+erability handling, sector-specific guidance, research, tools, and community projects.
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -240,6 +241,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 
 - [Black Duck (Synopsys)](https://www.synopsys.com/software-integrity.html) - Binary-code fingerprinting and snippet detection, common in automotive and medical compliance programmes. *Commercial.*
 - [CRACI](https://craci.com/build-time-sboms) - Managed GitHub Actions runners that record the dependencies each build pulls in and produce a CycloneDX or SPDX SBOM per job, then track vulnerabilities in what shipped. Relevant to the SBOM and vulnerability-handling requirements in Annex I. *Commercial.*
+- [ExploitClock](https://exploitclock.com/) - Hosted service that imports CycloneDX or SPDX SBOMs, matches components against CISA KEV, ENISA EUVD and OSV, and tracks the Art. 14 reporting deadlines (24 hours, 72 hours, final report) with drafts in the field set of ENISA's Single Reporting Platform. Relevant to the vulnerability-handling requirements of Annex I Part II and to Art. 14. *Commercial; free SBOM check without an account.*
 - [FOSSA](https://fossa.com/) - Software composition analysis combining licence compliance with SBOM generation. *Commercial.*
 - [Insignary Clarity](https://www.insignary.com/) - Binary-level fingerprinting without source-code access. *Commercial.*
 - [Mend](https://www.mend.io/) - Binary hash matching, policy engine, and vulnerability management. *Commercial.*
