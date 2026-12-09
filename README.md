@@ -244,6 +244,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 - [Insignary Clarity](https://www.insignary.com/) - Binary-level fingerprinting without source-code access. *Commercial.*
 - [Mend](https://www.mend.io/) - Binary hash matching, policy engine, and vulnerability management. *Commercial.*
 - [Snyk](https://snyk.io/) - Developer-centric SCA with SBOM export and vulnerability detection. *Commercial.*
+- [TegmenSoft](https://www.tegmensoft.com.tr/en/platform) - Platform for embedded and IoT manufacturers that starts from a firmware image, a build SBOM or a component list and keeps the CRA records per product version: SBOM, vulnerabilities with CISA KEV and EUVD evidence, technical documentation (Annex VII) and Article 14 reporting deadlines and records, with signed OTA updates through an ESP32 device SDK. *Commercial.*
 
 ### Coordinated Vulnerability Disclosure
 
