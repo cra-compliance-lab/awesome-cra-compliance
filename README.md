@@ -224,6 +224,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 *Vulnerability analysis and disclosure:*
 
 - [Cosign (sigstore)](https://github.com/sigstore/cosign) - Signs and attests SBOMs and attaches them to OCI artifacts for supply-chain integrity. *Apache-2.0.*
+- [cra-watch](https://github.com/ntoledo319/cra-watch) - Command-line tool, GitHub Action and pre-commit hook that intersects lockfiles or CycloneDX/SPDX JSON SBOMs with the CISA Known Exploited Vulnerabilities catalogue, as a first screen for CRA Art. 14 reporting. *MIT.*
 - [Dependency-Track (OWASP)](https://github.com/DependencyTrack/dependency-track) - Continuous SBOM-based component analysis platform with policy engine and VEX support. *Apache-2.0.*
 - [Grype](https://github.com/anchore/grype) - CVE scanner that consumes CycloneDX and SPDX SBOMs. *Apache-2.0.*
 - [Sapper](https://github.com/Perruer/sapper) - Builds one dependency graph from the CycloneDX and SPDX SBOMs of all products and OSV advisories, and reports which products each vulnerability reaches, with actively exploited ones (CISA KEV) first and OpenVEX statements applied. Supports the vulnerability-handling requirements of Annex I Part II and triage for Art. 14 reporting of actively exploited vulnerabilities. *Apache-2.0.*
