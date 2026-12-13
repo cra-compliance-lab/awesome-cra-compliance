@@ -374,6 +374,7 @@ These books are **copyrighted**. Links go to publishers or neutral reference pag
 - [Open Source Initiative (OSI) — CRA pages](https://opensource.org/) - OSI commentary on Art. 2 (open-source scope) and Art. 24 (open-source stewards).
 - [Eclipse Foundation CRA pages](https://cra.eclipse.org/) - Eclipse's CRA guidance for open-source communities.
 - [Cyber Resilience Act: a guide to the regulation (Cybersecurity Database)](https://www.cybersecuritydatabase.org/en/guides/cra/) - Free guide covering key dates, product categories, essential requirements, reporting obligations and follow-up acts, with links to the official texts. *Free.*
+- [CRA Readiness Check (GitHub Action)](https://github.com/GerardD95/cra-readiness-action) - Free, dependency-free GitHub Action that scans a repository for indicative CRA signals (vulnerability disclosure policy, SBOM, dependency update automation, security scanning, support period) and prints a score and fix list; companion [browser gap check](https://gerardd95.github.io/cra-readiness-site/) runs a 22-question self-assessment locally. Indicative only, not a conformity assessment. *MIT.*
 
 ---
 
