@@ -183,6 +183,7 @@ CRA Annex I Part II (1) obliges manufacturers to identify and document the compo
 
 *Specifications and reference publications:*
 
+- [AnnexSeal](https://github.com/AnnexSeal/annexseal) - Offline browser-local and CLI SBOM validator against BSI TR-03183-2 v2.1.0, EU CRA Annex I/VII, and bundled CISA KEV rules, with CycloneDX 1.6 / SPDX 3.0.1 conversion, ENISA SRP dossier generation, and Ed25519-signed Annex VII archiving. *MIT open-source core; commercial Pro features.*
 - [CISA SBOM landing page](https://www.cisa.gov/sbom) - US CISA hub of SBOM resources; aligns with the CRA approach and is referenced across EU material. *Free.*
 - [CSAF v2.0 (OASIS)](https://csaf.io/) - Machine-readable vulnerability advisory format named by prEN 40000-1-3 `[RLS-2-RQ-03-RE]`, published as ISO/IEC 20153:2025. *Free and open.*
 - [CycloneDX Specification](https://cyclonedx.org/specification/overview/) - OWASP-maintained SBOM format satisfying prEN 40000-1-3 `[PRE-7-RQ-04]`. *Free and open; current version 1.6.*
