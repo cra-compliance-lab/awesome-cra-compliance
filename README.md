@@ -250,6 +250,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 - [ENISA — Good practice guide on vulnerability disclosure](https://www.enisa.europa.eu/publications/vulnerability-disclosure) - ENISA's multi-stakeholder guide, often cited by Art. 13(8) and Annex I Part II (5). *Free download.*
 - [FIRST — PSIRT Services Framework](https://www.first.org/standards/frameworks/psirts/) - Framework for operating a Product Security Incident Response Team; critical for CRA vulnerability-handling obligations. *Free.*
 - [OASIS CSAF (Common Security Advisory Framework)](https://csaf.io/) - Machine-readable security advisory format used by Siemens, Red Hat, Cisco and others for CVD automation. *Free and open.*
+- [CRA Vulnerability Reporting & VDP Ready](https://cra-vdp.radarbg.com/) - Free browser-local tool that computes CRA Art. 14 early-warning (24 h), incident (72 h) and vulnerability (14 d) reporting deadlines in UTC, runs a nine-item Art. 13(8) coordinated vulnerability disclosure readiness check, and exports Art. 14 report templates and a CSIRT contact CSV. *Free core; optional paid exports.*
 - **ENISA — Single Reporting Platform** *(not yet released — placeholder)* - Art. 14 requires early warning, incident, and vulnerability reports to be routed through a single reporting platform run by ENISA. ENISA has not yet published the platform or its technical interface; monitor [ENISA announcements](https://www.enisa.europa.eu/news) for release news.
 
 ### ENISA Guidelines
