@@ -216,6 +216,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 - [bomber](https://github.com/devops-kung-fu/bomber) - SBOM vulnerability scanner with pluggable data-provider backends. *Apache-2.0.*
 - [cra-sbom-evidence](https://github.com/plusultra-tools/cra-sbom-evidence) - CRA Annex I Part II (1) preflight: scores a CycloneDX/SPDX SBOM against BSI TR-03183-2 mandatory fields and emits an Article 14 evidence bundle. *MIT.*
 - [CycloneDX CLI](https://github.com/CycloneDX/cyclonedx-cli) - Schema validation, format conversion, and SBOM merge/diff operations. *Apache-2.0.*
+- [eu-cra-sbom-enisa-mcp](https://github.com/xiaomo945/eu-cra-sbom-enisa-mcp) - Audits CycloneDX and SPDX SBOM metadata against Annex I Part II (1) fields (`purl`, hashes, supplier, versions) and computes Article 14 ENISA 24h/72h/14d notification deadlines. Runs locally over stdio MCP or CLI with a browser-side sandbox companion. *MIT.*
 - [ntia-conformance-checker](https://github.com/spdx/ntia-conformance-checker) - Automated NTIA Minimum Elements verification for SPDX SBOMs. *Apache-2.0.*
 - [sbomqs](https://github.com/interlynk-io/sbomqs) - Quality and compliance scorer with built-in profiles for BSI TR-03183-2, NTIA Minimum Elements, FSCT v3, and OpenChain Telco. *Apache-2.0.*
 - [sbom-tools](https://github.com/sbom-tool/sbom-tools) - Semantic SBOM/CBOM diff and scoring tool with CRA, NTIA, and NIST SSDF profiles plus VEX state tracking. *MIT.*
