@@ -223,6 +223,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 
 *Vulnerability analysis and disclosure:*
 
+- [consigne-cra](https://github.com/Consigne-Studio/consigne-cra) - Offline command-line tool that builds CycloneDX 1.6 SBOMs from lockfiles (npm, NuGet, PyPI, Cargo, Go, Composer), matches components against OSV and the CISA KEV catalogue, and records VEX triage decisions (CycloneDX, OpenVEX, CSAF). Free edition only; a separate paid edition exists. *Free (MIT).*
 - [Cosign (sigstore)](https://github.com/sigstore/cosign) - Signs and attests SBOMs and attaches them to OCI artifacts for supply-chain integrity. *Apache-2.0.*
 - [Dependency-Track (OWASP)](https://github.com/DependencyTrack/dependency-track) - Continuous SBOM-based component analysis platform with policy engine and VEX support. *Apache-2.0.*
 - [Grype](https://github.com/anchore/grype) - CVE scanner that consumes CycloneDX and SPDX SBOMs. *Apache-2.0.*
