@@ -223,6 +223,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 
 *Vulnerability analysis and disclosure:*
 
+- [agents-md-appsec-starter](https://github.com/cve-fix-playbook/agents-md-appsec-starter) - MIT starter that combines AGENTS.md guardrails for AI coding agents with an OSV-Scanner GitHub Actions workflow that fails pull requests introducing new known vulnerabilities, supporting vulnerability handling in CI. *MIT.*
 - [Cosign (sigstore)](https://github.com/sigstore/cosign) - Signs and attests SBOMs and attaches them to OCI artifacts for supply-chain integrity. *Apache-2.0.*
 - [Dependency-Track (OWASP)](https://github.com/DependencyTrack/dependency-track) - Continuous SBOM-based component analysis platform with policy engine and VEX support. *Apache-2.0.*
 - [Grype](https://github.com/anchore/grype) - CVE scanner that consumes CycloneDX and SPDX SBOMs. *Apache-2.0.*
