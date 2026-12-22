@@ -242,6 +242,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 - [CRACI](https://craci.com/build-time-sboms) - Managed GitHub Actions runners that record the dependencies each build pulls in and produce a CycloneDX or SPDX SBOM per job, then track vulnerabilities in what shipped. Relevant to the SBOM and vulnerability-handling requirements in Annex I. *Commercial.*
 - [FOSSA](https://fossa.com/) - Software composition analysis combining licence compliance with SBOM generation. *Commercial.*
 - [Insignary Clarity](https://www.insignary.com/) - Binary-level fingerprinting without source-code access. *Commercial.*
+- [KernID](https://kernid.com/en/) - Local CLI and compliance platform for embedded C/C++ (GCC, Keil, IAR, STM32CubeMX, ESP-IDF) and Yocto/Linux builds, producing BSI TR-03183-2 SHA-512 CycloneDX 1.6 SBOMs, DWARF/.map VEX triage, and ENISA Art. 14(7) drafts. Includes free client-side [BSI SBOM Validator](https://kernid.com/en/sbom-validator/) and [ENISA Art. 14(7) Calculator](https://kernid.com/en/tools/enisa-article-14-calculator/). *Commercial; browser tools and CLI free.*
 - [Mend](https://www.mend.io/) - Binary hash matching, policy engine, and vulnerability management. *Commercial.*
 - [Snyk](https://snyk.io/) - Developer-centric SCA with SBOM export and vulnerability detection. *Commercial.*
 
