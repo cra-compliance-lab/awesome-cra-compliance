@@ -238,6 +238,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 
 *Commercial SCA / SBOM platforms:*
 
+- [Ashrigg Inspect](https://ashrigg.com/inspect) - Command-line tool that writes CycloneDX and SPDX SBOMs, checks them against BSI TR-03183-2, signs them, applies VEX statements, and re-checks the SBOMs of shipped releases for new and actively exploited vulnerabilities. Relevant to the SBOM and vulnerability-handling requirements in Annex I. *Commercial.*
 - [Black Duck (Synopsys)](https://www.synopsys.com/software-integrity.html) - Binary-code fingerprinting and snippet detection, common in automotive and medical compliance programmes. *Commercial.*
 - [CRACI](https://craci.com/build-time-sboms) - Managed GitHub Actions runners that record the dependencies each build pulls in and produce a CycloneDX or SPDX SBOM per job, then track vulnerabilities in what shipped. Relevant to the SBOM and vulnerability-handling requirements in Annex I. *Commercial.*
 - [FOSSA](https://fossa.com/) - Software composition analysis combining licence compliance with SBOM generation. *Commercial.*
