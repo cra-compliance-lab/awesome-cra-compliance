@@ -202,6 +202,7 @@ CRA Annex I Part II (1) obliges manufacturers to identify and document the compo
 - [Trivy](https://github.com/aquasecurity/trivy) - Container and filesystem SBOM generator combined with a vulnerability scanner in one binary. *Apache-2.0.*
 - [Yocto Project SPDX generation](https://docs.yoctoproject.org/dev/dev-manual/sbom.html) - Native SPDX SBOM output for embedded and IoT builds using the Yocto/OpenEmbedded framework. *Open-source.*
 - [CRANE](https://github.com/cra-norm-engine/crane) - Open-source CRA compliance evidence engine that evaluates SBOMs and related artefacts against machine-readable CRA requirements and produces structured compliance evidence. *AGPL-3.0.*
+- [CRAShield](https://github.com/iix-ai/crashield) - Zero-dependency CycloneDX 1.5 SBOM generator, live Google OSV.dev CVE scanner, GitHub Action, and MCP server for EU CRA Annex I and Article 14 readiness checks. *MIT.*
 
 *Cryptographic Bill of Materials (CBOM) tools (open source):*
 
