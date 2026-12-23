@@ -13,6 +13,40 @@ The CRA is the first EU-wide horizontal regulation setting mandatory cybersecuri
 
 ---
 
+## Start Here
+
+| If you want to… | Go to |
+|---|---|
+| Understand what the CRA requires and from when | [Official Regulation & Legislation](#official-regulation--legislation) · [Timeline & Milestones](#timeline--milestones) |
+| See where things stand today: standards, notified bodies, pending acts | [Timeline & Milestones](#timeline--milestones) |
+| Find the standard, drafts, slides, and videos for your product | [ETSI product standards](#vertical-standards-etsi-en-304-6xx-series) · [CEN and CENELEC product standards](#vertical-standards-cen-and-cenelec) |
+| Report an actively exploited vulnerability or a severe incident | [Reporting & the Single Reporting Platform](#reporting--the-single-reporting-platform) |
+| Know which conformity route applies and whether you need a notified body | [Conformity Assessment Procedures](#conformity-assessment-procedures-modules-a-bc-h) · [Notified Bodies & Accreditation](#notified-bodies--accreditation) |
+| Set up SBOMs and vulnerability handling | [SBOM & Transparency](#sbom--transparency) · [Coordinated Vulnerability Disclosure](#coordinated-vulnerability-disclosure) · [Tools](TOOLS.md) |
+| Check how the CRA fits with RED, NIS2, the AI Act, and other rules | [Relationship to Other EU Regulation](#relationship-to-other-eu-regulation) |
+| Get support as an SME or an open-source project | [EU CRA Cluster Projects](#eu-cra-cluster-projects) · [ENISA Guidelines](#enisa-guidelines) · [Community, Portals & Further Reading](#community-portals--further-reading) |
+| Watch an introduction first | [CEN-CENELEC Horizontal Webinars](#cen-cenelec-horizontal-webinars) |
+
+<details>
+<summary>Key terms in plain words</summary>
+
+- **CRA** - The Cyber Resilience Act, Regulation (EU) 2024/2847: the EU law that sets cybersecurity requirements for products with digital elements.
+- **Product with digital elements** - Any software or hardware product, including its remote data processing solutions, that is placed on the EU market.
+- **Essential requirements** - The mandatory requirements in Annex I: Part I covers the security properties of the product, Part II covers how the manufacturer handles vulnerabilities.
+- **Important and critical products** - Product categories listed in Annex III (important, Class I and Class II) and Annex IV (critical) that face stricter conformity assessment.
+- **Harmonised standard** - A European standard requested by the Commission. Once its reference is published in the Official Journal, following it gives a presumption of conformity with the requirements it covers.
+- **M/606** - The Commission's standardisation request asking CEN, CENELEC, and ETSI (the European Standardisation Organisations, ESOs) to write the CRA standards.
+- **Conformity assessment** - The procedure by which a manufacturer shows that a product meets the essential requirements, either by self-assessment or with a third party.
+- **Notified body** - An independent conformity assessment body that a Member State has notified to carry out third-party assessment.
+- **EUCC** - The EU certification scheme based on Common Criteria, set up under the Cybersecurity Act.
+- **SBOM** - Software bill of materials: a formal record of the components contained in a product.
+- **CVD** - Coordinated vulnerability disclosure: a process for receiving vulnerability reports and publishing fixes in an orderly way.
+- **SRP** - The single reporting platform run by ENISA, through which manufacturers send the notifications required by Art. 14.
+
+</details>
+
+---
+
 ## Contents
 
 - [The Cyber Resilience Act](#the-cyber-resilience-act)
@@ -33,6 +67,7 @@ The CRA is the first EU-wide horizontal regulation setting mandatory cybersecuri
 - [Vulnerability Handling & Reporting](#vulnerability-handling--reporting)
   - [Reporting & the Single Reporting Platform](#reporting--the-single-reporting-platform)
   - [SBOM & Transparency](#sbom--transparency)
+  - [Tools (separate file)](TOOLS.md)
   - [Coordinated Vulnerability Disclosure](#coordinated-vulnerability-disclosure)
   - [ENISA Guidelines](#enisa-guidelines)
 - [Product-Category Deep Dives (Webinars & Slides)](#product-category-deep-dives-webinars--slides)
@@ -67,7 +102,7 @@ The authoritative sources. Always read these before secondary material.
 
 Non-binding but highly influential. Notified bodies and market-surveillance authorities will reference these.
 
-- [Commission guidance on the application of Regulation (EU) 2024/2847 (C/2026/6013)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202606013) — The Commission's guidance on applying the CRA, approved as C(2026) 5252 on 27 July 2026 and published in the Official Journal on 17 November 2026 in 257 numbered paragraphs. Non-binding. See also the [Commission announcement](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-new-guidance-support-timely-cyber-resilience-act-implementation). The local copy [`docs/eu/commission-guidance-on-cra-application.pdf`](docs/eu/commission-guidance-on-cra-application.pdf) is the earlier consultation draft.
+- [Commission guidance on the application of Regulation (EU) 2024/2847 (C/2026/6013)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202606013) — The Commission's guidance on applying the CRA, approved as C(2026) 5252 on 27 July 2026 and published in the Official Journal on 17 November 2026 in 257 numbered paragraphs. Non-binding. See also the [Commission announcement](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-new-guidance-support-timely-cyber-resilience-act-implementation). The local copy [`docs/eu/commission-guidance-on-cra-application.pdf`](docs/eu/commission-guidance-on-cra-application.pdf) is the earlier consultation draft, from the Commission's [consultation page](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16959-Draft-Commission-guidance-on-the-Cyber-Resilience-Act_en).
 - [CRA FAQ (European Commission)](https://digital-strategy.ec.europa.eu/en/library/cyber-resilience-act-implementation-frequently-asked-questions) — The Commission services' living FAQ on scope, definitions, timelines, and common manufacturer questions; first published 3 December 2025 and last updated 4 September 2026 (v1.4). The local copy [`docs/eu/cra-faq.pdf`](docs/eu/cra-faq.pdf) is the first, preliminary edition.
 - [FAQ on the conformity assessment regime under the CRA (European Commission)](https://digital-strategy.ec.europa.eu/en/library/frequently-asked-questions-implementation-conformity-assessment-regime-under-cyber-resilience-act) — Commission services' answers to 28 questions on notified bodies, accreditation, and Modules B+C and H, published 11 December 2026.
 - [Cyber Resilience Act — Implementation (European Commission)](https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation) — The Commission's implementation timeline, with topic pages on [standardisation](https://digital-strategy.ec.europa.eu/en/policies/cra-standardisation), [reporting obligations](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting), [conformity assessment](https://digital-strategy.ec.europa.eu/en/policies/cra-conformity-assessment), [open source](https://digital-strategy.ec.europa.eu/en/policies/cra-open-source), and [micro, small and medium-sized enterprises](https://digital-strategy.ec.europa.eu/en/policies/cra-msmes).
@@ -114,11 +149,11 @@ The M/606 mandate lists **41 standards to be drafted**: entries 1–14 are horiz
 
 ### Horizontal Standards (CEN/CLC JTC 13)
 
-The `EN 40000-1-x` family is developed by CEN-CLC/JTC 13 WG 9 and applies across all CRA products. Each title links to the standard's CEN-CENELEC project record, which opens at the table with its status and dates (checked on 23 December 2026). For a plain overview of the series, see the [STAN4CRA page on CEN-CLC/JTC 13](https://www.stan4cra.eu/cenclcjtc13).
+The `EN 40000-1-x` family is developed by CEN-CLC/JTC 13 WG 9 and applies across all CRA products. Each title links to the standard's project record in the [CEN-CENELEC standards database](https://standards.cencenelec.eu/), which opens at the table with its status and dates (checked on 23 December 2026). For a plain overview of the series, see the [STAN4CRA page on CEN-CLC/JTC 13](https://www.stan4cra.eu/cenclcjtc13).
 
-- [EN 40000-1-1:2026 — Vocabulary](https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:82349,25&cs=16635E5B87CB4221D8FFC1A74EC94EC6B#DASHBOARD_LISTPROJECT) - Terms and definitions for the series. Published; available since 18 November 2026, with no Official Journal citation expected. *Paid standard.*
-- [EN 40000-1-2:2026 — Principles, product risk management, and lifecycle activities](https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:81335,25&cs=12AE5EC727F6FE08205C3342F485FB073#DASHBOARD_LISTPROJECT) - Supports M/606 entry 1 (risk-based design, development, and production; Annex I Part I point 1). Published; available since 18 November 2026, with no Official Journal citation expected according to the CEN record. *Paid standard.*
-- [FprEN 40000-1-3:2026 — Vulnerability handling](https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:81343,25&cs=15781C8F1FFD5C2E76320E51B347858F5#DASHBOARD_LISTPROJECT) - Supports M/606 entry 15 and Annex I Part II: vulnerability management, SBOM, coordinated disclosure, security updates. Under approval; CEN lists ratification for 18 January 2027 and availability for 24 February 2027, with Official Journal citation expected. *Final draft.*
+- [EN 40000-1-1:2026 — Vocabulary](https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:82349,25&cs=16635E5B87CB4221D8FFC1A74EC94EC6B#DASHBOARD_LISTPROJECT) - Terms and definitions for the series. Published; available since 18 November 2026, with no Official Journal citation expected. *Paid standard.* Draft edition: [DIN Media](https://www.dinmedia.de/en/draft-standard/din-en-40000-1-1/399664868).
+- [EN 40000-1-2:2026 — Principles, product risk management, and lifecycle activities](https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:81335,25&cs=12AE5EC727F6FE08205C3342F485FB073#DASHBOARD_LISTPROJECT) - Supports M/606 entry 1 (risk-based design, development, and production; Annex I Part I point 1). Published; available since 18 November 2026, with no Official Journal citation expected according to the CEN record. *Paid standard.* Draft edition: [DIN Media](https://www.dinmedia.de/en/draft-standard/din-en-40000-1-2/399705978).
+- [FprEN 40000-1-3:2026 — Vulnerability handling](https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:81343,25&cs=15781C8F1FFD5C2E76320E51B347858F5#DASHBOARD_LISTPROJECT) - Supports M/606 entry 15 and Annex I Part II: vulnerability management, SBOM, coordinated disclosure, security updates. Under approval; CEN lists ratification for 18 January 2027 and availability for 24 February 2027, with Official Journal citation expected. *Final draft.* Draft edition: [DIN Media](https://www.dinmedia.de/en/draft-standard/din-en-40000-1-3/398007938). Short video: [CYBERSTAND](https://www.youtube.com/watch?v=jzLPyJ1SApg).
 - [prEN 40000-1-4 — Generic security requirements](https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:81344,25&cs=1A90D9968817B7D255241F6840183BB3A#DASHBOARD_LISTPROJECT) - Supports M/606 entries 2–14, the security requirements of Annex I Part I point 2(a)–(m). Under drafting; M/606 deadline 30 October 2027. *Draft.*
 
 ### Vertical Standards (ETSI EN 304-6xx series)
@@ -126,6 +161,30 @@ The `EN 40000-1-x` family is developed by CEN-CLC/JTC 13 WG 9 and applies across
 Per-product-category standards under ETSI TC CYBER (working group EUSR), covering 17 of the **Annex III (Important products)** categories. ETSI opened the public enquiry on all 17 on 13 August 2026 ([press release](https://www.etsi.org/newsroom/press-releases/etsi-launches-approval-process-for-17-european-standards-supporting-the-cyber-resilience-act/)); the enquiry drafts (V1.0.x, July–August 2026) are in the ETSI deliver area linked from each entry. None is yet a published EN or cited in the Official Journal; the revised M/606 deadline is 31 January 2027. Final versions will be published at no cost via the [ETSI standards portal](https://www.etsi.org/standards).
 
 > 📥 **Latest working drafts are publicly downloadable** from the ETSI docbox at **<https://docbox.etsi.org/CYBER/EUSR/Open>**. In December 2026 it held drafts after public enquiry (dated November–December 2026) for EN 304 618, 619, 622, 623, 627, 635, and 636. The `Vertical_Standards/` folder of this repository holds older pre-enquiry drafts, kept for reference only.
+
+| Standard | Product | Class | Status, December 2026 | Deep-dive session | Short video |
+|---|---|---|---|---|---|
+| [EN 304 617](https://www.etsi.org/deliver/etsi_en/304600_304699/304617/) | Browsers | I | Enquiry draft | 29 Jan 2026: [video](https://www.youtube.com/watch?v=RTYrnjoqzaw) · [slides](presentations/Browsers%20Deep%20Dive%20Session%20With%20Two%20Dans.pdf) | [video](https://www.youtube.com/watch?v=HGmWViyErk0) · [with 618](https://www.youtube.com/watch?v=u28ncZlznlA) |
+| [EN 304 618](https://www.etsi.org/deliver/etsi_en/304600_304699/304618/) | Password Managers | I | After enquiry: V1.0.1, 14 Dec 2026 | 19 Jan 2026: [video](https://www.youtube.com/watch?v=IJC-70wlRHA) · [slides](presentations/Deep%20Dive%20Session%20on%20Password%20Managers.pdf) | [with 617](https://www.youtube.com/watch?v=u28ncZlznlA) |
+| [EN 304 619](https://www.etsi.org/deliver/etsi_en/304600_304699/304619/) | Antivirus / Antimalware | I | After enquiry: V1.0.3, 18 Nov 2026 | 29 Jan 2026: [video](https://www.youtube.com/watch?v=LEF9kcAkn5I) · [slides](presentations/Cybersecurity%20requirements%20for%20software%20that%20searches%20for,%20removes,%20or%20quarantines%20malicious%20software.%20Deep%20Dive%20Session.pdf) | [video](https://www.youtube.com/watch?v=T8vIgLbMWDg) |
+| [EN 304 620](https://www.etsi.org/deliver/etsi_en/304600_304699/304620/) | VPN Products | I | Enquiry draft | 15 Jan 2026: [video](https://www.youtube.com/watch?v=JXll0Qw0Yp4) · [slides](presentations/Deep%20Dive%20Session%20on%20VPNs.pdf) | [video](https://www.youtube.com/watch?v=eDmzea-042k) |
+| [EN 304 621](https://www.etsi.org/deliver/etsi_en/304600_304699/304621/) | Network Management Systems | I | Enquiry draft | 29 Jan 2026: [video](https://www.youtube.com/watch?v=Q8Pp3mk1Ne8) · [slides](presentations/Deep%20Dive%20Session%20on%20Network%20Management%20Systems%20\(NMS\).pdf) | — |
+| [EN 304 622](https://www.etsi.org/deliver/etsi_en/304600_304699/304622/) | SIEM Systems | I | After enquiry: V1.0.1, 24 Nov 2026 | 26 Jan 2026: [video](https://www.youtube.com/watch?v=3PKGpO0Fs-I) · [slides](presentations/Cybersecurity%20requirements%20for%20security%20information%20and%20event%20management%20\(SIEM\)%20systems.pdf) | [video](https://www.youtube.com/watch?v=mPVKEk1UtTI) |
+| [EN 304 623](https://www.etsi.org/deliver/etsi_en/304600_304699/304623/) | Boot Managers | I | After enquiry: V1.0.0, 23 Nov 2026 | 19 Jan 2026: [video](https://www.youtube.com/watch?v=pVeg70coS5s) · [slides](presentations/EN%20304%20623%20%20Boot%20Managers%20Deep%20Dive%20Session.pdf) | [video](https://www.youtube.com/watch?v=KdQWT5BwYmQ) |
+| [EN 304 624](https://www.etsi.org/deliver/etsi_en/304600_304699/304624/) | PKI & Digital Certificate Issuance Software | I | Enquiry draft | 15 Jan 2026: [video](https://www.youtube.com/watch?v=Jq1D0VexKVc) · [slides](presentations/Deep%20Dive%20Session%20on%20PKI%20and%20digital%20certificate%20issuance%20software.pdf) | [video](https://www.youtube.com/watch?v=3RZPJIzJg88) |
+| [EN 304 625](https://www.etsi.org/deliver/etsi_en/304600_304699/304625/) | Physical & Virtual Network Interfaces | I | Enquiry draft | 29 Jan 2026: [video](https://www.youtube.com/watch?v=SDeJE2Uf96k) · [slides](presentations/Deep%20Dive%20Session%20on%20Physical%20and%20Virtual%20Network%20Interfaces.pdf) | — |
+| [EN 304 626](https://www.etsi.org/deliver/etsi_en/304600_304699/304626/) | Operating Systems | I | Enquiry draft | 26 Jan 2026: [video](https://www.youtube.com/watch?v=ByQSbsXCtdA) · [slides](presentations/Cybersecurity%20requirements%20for%20Operating%20Systems%20Deep%20Dive%20Session.pdf) | [video](https://www.youtube.com/watch?v=J2jBaANBZD0) |
+| [EN 304 627](https://www.etsi.org/deliver/etsi_en/304600_304699/304627/) | Routers, Modems and Switches | I | After enquiry: V1.0.2, 14 Dec 2026 | 17 Dec 2025: [video](https://www.youtube.com/watch?v=j5ND5vv8wZc) · [slides](presentations/Cybersecurity%20requirements%20for%20routers,%20modems%20intended%20for%20the%20connection%20to%20the%20internet,%20and%20switches%20Deep%20Dive%20Session.pdf) | [video](https://www.youtube.com/watch?v=SzkXlb3hThU) |
+| [EN 304 631](https://www.etsi.org/deliver/etsi_en/304600_304699/304631/) | Smart Home Virtual Assistants | I | Enquiry draft | 9 Feb 2026: [video](https://www.youtube.com/watch?v=TyEIeUX2u-M) · [slides](presentations/Deep%20dive%20session%20Consumer%20IoT%20Vertical%20Standards.pdf) (joint consumer IoT session) | — |
+| [EN 304 632](https://www.etsi.org/deliver/etsi_en/304600_304699/304632/) | Smart Home Security Products | I | Enquiry draft | 9 Feb 2026: [video](https://www.youtube.com/watch?v=TyEIeUX2u-M) · [slides](presentations/Deep%20dive%20session%20Consumer%20IoT%20Vertical%20Standards.pdf) (joint consumer IoT session) | — |
+| [EN 304 633](https://www.etsi.org/deliver/etsi_en/304600_304699/304633/) | Connected Toys | I | Enquiry draft | 9 Feb 2026: [video](https://www.youtube.com/watch?v=TyEIeUX2u-M) · [slides](presentations/Deep%20dive%20session%20Consumer%20IoT%20Vertical%20Standards.pdf) (joint consumer IoT session) | — |
+| [EN 304 634](https://www.etsi.org/deliver/etsi_en/304600_304699/304634/) | Personal Wearables | I | Enquiry draft | 9 Feb 2026: [video](https://www.youtube.com/watch?v=TyEIeUX2u-M) · [slides](presentations/Deep%20dive%20session%20Consumer%20IoT%20Vertical%20Standards.pdf) (joint consumer IoT session) | [video](https://www.youtube.com/watch?v=HCvMHm_kS7c) |
+| [EN 304 635](https://www.etsi.org/deliver/etsi_en/304600_304699/304635/) | Virtualisation and Containers | II | After enquiry: V1.0.9, 30 Oct 2026 | — | [video](https://www.youtube.com/watch?v=2OxVkhEitWY) |
+| [EN 304 636](https://www.etsi.org/deliver/etsi_en/304600_304699/304636/) | Firewalls, IDS/IPS | II | After enquiry: V1.0.1, 14 Dec 2026 | 22 Dec 2025: [video](https://www.youtube.com/watch?v=XqSl61ud3PA) · [slides](presentations/Deep%20Dive%20Session%20on%20Firewalls.pdf) | — |
+
+**How to read the table.** *Class* is the Annex III class of important products: under Art. 32, a Class I product may use self-assessment only where harmonised standards, common specifications, or a certification scheme are fully applied, while a Class II product always needs third-party assessment. *Enquiry draft* is the version sent out for public comment in 2026; *after enquiry* is the committee's revised draft, which is not yet final. Deep-dive sessions were run by STAN4CRA and ETSI between December 2025 and February 2026, and their slide decks are mirrored in `presentations/`. Short videos are from the [CYBERSTAND YouTube channel](https://www.youtube.com/@CYBERSTANDEU), published in late November and December 2026.
+<details>
+<summary>Scope notes for each ETSI standard (17)</summary>
 
 - [EN 304-617 — Browsers](https://www.etsi.org/deliver/etsi_en/304600_304699/304617/) - Cybersecurity requirements for standalone and embedded browsers. *Class I Important product. Free draft.*
 - [EN 304-618 — Password Managers](https://www.etsi.org/deliver/etsi_en/304600_304699/304618/) - Requirements for password manager products; covers credential storage, master-password handling, browser-integration threats. *Class I Important product.*
@@ -145,9 +204,29 @@ Per-product-category standards under ETSI TC CYBER (working group EUSR), coverin
 - [EN 304-635 — Virtualisation and Containers](https://www.etsi.org/deliver/etsi_en/304600_304699/304635/) - Requirements for hypervisors and container runtimes. *Class II Important product.*
 - [EN 304-636 — Firewalls, IDS/IPS](https://www.etsi.org/deliver/etsi_en/304600_304699/304636/) - Class II Important-product standard.
 
+</details>
+
 ### Vertical Standards (CEN and CENELEC)
 
 The remaining M/606 vertical entries, plus industrial (OT) profiles that parallel several ETSI standards, are drafted in CEN and CENELEC committees. Numbers and titles follow the [STAN4CRA topics page](https://www.stan4cra.eu/topic); all were drafts at the time of writing.
+
+| Standard | Product category | CRA category | Committee | Webinars and deep dives | Short video |
+|---|---|---|---|---|---|
+| [prEN 40000-10](https://www.stan4cra.eu/centc244) | Identity management systems and privileged access management software and hardware, including authentication and access control readers and biometric readers | Important, Class I | CEN/TC 224 | Webinar, 25 Feb 2026: [video](https://www.youtube.com/watch?v=mdldrP3Dq1M) · [slides](presentations/2026-02-25-webinar_cra-standards-unlocked-cybersecurity-requirements-for-identity-management-systems.pdf)<br>Deep dive, 18 Mar 2026: [video](https://www.youtube.com/watch?v=sPnvxDujEVg) · [slides](presentations/2026-03-18_cra_unlocked_cybersecurity_requirements_deep-dive_tc224wg17_cra.pdf) | [video](https://www.youtube.com/watch?v=1s1jQNfoUGg) |
+| [prEN 40000-11](https://www.stan4cra.eu/centc244) | Hardware devices with security boxes | Critical (Annex IV) | CEN/TC 224 WG 17 | Webinar, 8 Jan 2026: [event page](https://www.cencenelec.eu/news-events/events/2026/2026-01-08-cra-standards-unlocked/) · [slides](presentations/cra-standards-unlocked-cybersecurity-requirements-for-hardware-devices-with-security-boxes.pdf) · [Q&A](presentations/qa-report-0108.pdf)<br>Deep dive, 22 Jan 2026: [video](https://www.youtube.com/watch?v=mprdi2RSoww) · [slides](presentations/cra-standards-unlocked_deep-dive_cybersecurity-requirements-for-hardware-devices-with-security-boxes.pdf) | [video](https://www.youtube.com/watch?v=Jd9E0V3DqyA) |
+| [Number not yet assigned](https://www.stan4cra.eu/cenclcjtc13) | Smart meter gateways within smart metering systems | Critical (Annex IV) | CEN-CLC/JTC 13 WG 6 | Webinar, 23 Feb 2026: [video](https://www.youtube.com/watch?v=z4aCSxbHdOU) · [slides](presentations/2026-02-23_cra-standards-unlocked-cybersecurity-requirements-for-smgw_final.pdf) · [Q&A](presentations/q-a_report_webinar_cra_unlocked_smart_meter_gateways_2026-02-23.pdf)<br>Deep dive part 1, 2 Mar 2026: [video](https://www.youtube.com/watch?v=oFdbyRgf7d4) · [slides](presentations/2026-03-02_deepdive_part1-smartmeter-gateways.pdf) | [video](https://www.youtube.com/watch?v=YFYwiTI3XQc) |
+| [prEN 50764](https://www.stan4cra.eu/clctc47x) | Platforms of smartcards and similar devices, including secure elements | Critical (Annex IV) | CLC/TC 47X WG 3 | — | [video](https://www.youtube.com/watch?v=bHrXZlyZmig) |
+| [Number not shown on STAN4CRA](https://www.stan4cra.eu/centc244) | Smartcard applications, similar devices, and secure elements (companion to prEN 50764) | Critical (Annex IV) | CEN/TC 224 WG 17 | Webinar, 25 Jul 2025: [video](https://www.youtube.com/watch?v=zyVaaW0bNs4) · [slides](presentations/2025-07-25_webinar_cra-standards-unlocked-navigating-smartcards-secure-element-compliance-under-cra.pdf) · [rapporteur's slides](presentations/2025-07-25_ivan_tc224wg17_cra_v41_webinar.pdf)<br>Deep dive, 13 Oct 2025: [video](https://www.youtube.com/watch?v=_C9HGqBT6qw) · [slides](presentations/2025-10-13_webinar_cra-standards-unlocked-navigating-smartcards-secure-element-compliance-under-cra.pdf) · [Q&A](presentations/q-a_report_webinar_cra_unlocked_deep_dive_2025-10-13.pdf) | [video, titled prEN 18330](https://www.youtube.com/watch?v=6Rgxoaml5qY) |
+| [prEN 50765](https://www.stan4cra.eu/clctc47x) | Microprocessors and microcontrollers with security-related functionalities | Important, Class I | CLC/TC 47X | — | — |
+| [prEN 50766](https://www.stan4cra.eu/clctc47x) | Tamper-resistant microprocessors and microcontrollers | Important, Class II | CLC/TC 47X | — | — |
+| [prEN 50767](https://www.stan4cra.eu/clctc47x) | ASICs and FPGAs with security-related functionalities | Important, Class I | CLC/TC 47X | — | — |
+| [EN IEC 62443-4-1:2018/prAA and EN IEC 62443-4-2:2019/prAA](https://www.stan4cra.eu/clctc65x) | Industrial (OT) components: draft European amendments that STAN4CRA lists as the common basis for the industrial variants of the VPN, network management, SIEM, network interface, router, and firewall categories | Important, Class I and II | CLC/TC 65X WG 3 | Webinar, 9 Sep 2025: [video](https://www.youtube.com/watch?v=fClHoC_t44E) · [slides](presentations/2025-09-08_webinar_unlocking_cra_iec62443-series-for-cra.pdf)<br>Webinar on ACS technical requirements, 7 May 2026: [video](https://www.youtube.com/watch?v=95SaOfdWmHU) · [slides](https://www.cencenelec.eu/media/CEN-CENELEC/Events/Webinars/2026/2026-05-07_cra_unlocked_clc-tc65x-wg3-acs-technical-requirements.pdf)<br>Deep dive on ACS component requirements, 18 May 2026: [event page](https://www.stan4cra.eu/event-details/cra-standards-unlocked-deep-dive-session-technical-component-requirements-for-acs), no recording published | [video](https://www.youtube.com/watch?v=ZLCl3z8Lusw) |
+| [prEN 50770-1 to -6](https://www.stan4cra.eu/clctc65x) | Security profiles for operational technology based on EN IEC 62443: firewalls and IDS/IPS (-1), network management systems (-2), physical and virtual network interfaces (-3), VPN (-4), routers, modems, and switches (-5), SIEM (-6) | Important, Class I and II | CLC/TC 65X WG 3 | — | — |
+
+See also the [AFNOR workshop of 9 December 2026](#conferences--other-events-2026) on the CLC/TC 47X standards.
+
+<details>
+<summary>Scope notes for each CEN and CENELEC standard (9)</summary>
 
 - [prEN 40000-10 — Identity management systems and privileged access management](https://www.stan4cra.eu/centc244) - Covers identity management systems, privileged access management software and hardware, and authentication and access control readers, including biometric readers. *CEN/TC 224. Class I Important product. Draft.*
 - [prEN 40000-11 — Hardware devices with security boxes](https://www.stan4cra.eu/centc244) - Requirements for hardware devices with a physical envelope for secure storage and cryptographic operations. *CEN/TC 224 WG 17. Critical product (Annex IV). Draft.*
@@ -158,6 +237,8 @@ The remaining M/606 vertical entries, plus industrial (OT) profiles that paralle
 - [prEN 50767 — ASICs and FPGAs with security-related functionalities](https://www.stan4cra.eu/clctc47x) - *CLC/TC 47X. Class I Important product. Draft.*
 - [EN IEC 62443-4-1:2018/prAA and EN IEC 62443-4-2:2019/prAA](https://www.stan4cra.eu/clctc65x) - Draft European amendments to the two IEC 62443 component standards, listed by STAN4CRA as the common basis for the industrial variants of the VPN, network management, SIEM, network interface, router, and firewall categories. *CLC/TC 65X WG 3. Draft.*
 - [prEN 50770-1 to -6 — Security for Operational Technologies: security profiles](https://www.stan4cra.eu/clctc65x) - Six OT security profiles based on EN IEC 62443: firewalls and IDS/IPS (-1), network management systems (-2), physical and virtual network interfaces (-3), VPN (-4), routers, modems, and switches (-5), and SIEM (-6). *CLC/TC 65X WG 3. Draft.*
+
+</details>
 
 ### Reference Standards (ISO/IEC, IEC 62443, BSI TR-03183)
 
@@ -215,7 +296,7 @@ Chapter IV of the CRA (notification of conformity assessment bodies) has applied
 
 Since 11 September 2026 manufacturers must notify actively exploited vulnerabilities and severe incidents (Art. 14) through the single reporting platform established under Art. 16 and operated by ENISA. The reporting obligations of open-source software stewards apply from 11 December 2027.
 
-- [ENISA — Single Reporting Platform (SRP)](https://www.enisa.europa.eu/cra-srp) - ENISA's landing page for the platform, linking all the material below. The platform was upgraded to version 1.6 on 15 December 2026.
+- [ENISA — Single Reporting Platform (SRP)](https://www.enisa.europa.eu/cra-srp) - ENISA's landing page for the platform, linking all the material below. The platform was upgraded to version 1.6 on 15 December 2026; later announcements appear in [ENISA news](https://www.enisa.europa.eu/news).
 - [CRA Single Reporting Platform — portal](https://portal.cra-srp.enisa.europa.eu/) - The live portal where a manufacturer's assigned representatives (ARs) register and submit notifications. ENISA's FAQ states that no API is provided in the initial release.
 - [SRP Frequently Asked Questions](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/frequently-asked-questions) - What must be reported, the deadlines, registration and roles, and who receives notifications. Updated 17 November 2026.
 - [CRA SRP — AR User Manual](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/cra-srp-ar-user-manual) - Step-by-step manual for registration, manufacturer association, and submitting the early warning, 72-hour notification, and final report. Version 1.6, updated 15 December 2026.
@@ -249,64 +330,11 @@ CRA Annex I Part II (1) obliges manufacturers to identify and document the compo
 - [CSAF v2.0 (OASIS)](https://csaf.io/) - Machine-readable vulnerability advisory format named by prEN 40000-1-3 `[RLS-2-RQ-03-RE]`, published as ISO/IEC 20153:2025. *Free and open.*
 - [CycloneDX Specification](https://cyclonedx.org/specification/overview/) - OWASP-maintained SBOM format satisfying prEN 40000-1-3 `[PRE-7-RQ-04]`. *Free and open; current version 1.7, standardised as ECMA-424 2nd edition (December 2025).*
 - [ENISA — SBOM Adoption State of Play 2026](https://www.enisa.europa.eu/publications/sbom-adoption-state-of-play-2026) - Survey-based report on how organisations are adopting SBOMs in response to the CRA. Published 9 June 2026. *Free.*
-- [ENISA — Technical Advisory for Software Bill of Materials](https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials) - Practical SBOM guidance for SMEs and open-source stewards covering data fields, formats, lifecycle and CI/CD integration, tooling, and threats. Published 22 October 2026 and since revised (file version 1.20); it replaces the 2025 draft "SBOM Analysis — Towards an Implementation Guide". *Free; non-binding.*
+- [ENISA — Technical Advisory for Software Bill of Materials](https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials) - Practical SBOM guidance for SMEs and open-source stewards covering data fields, formats, lifecycle and CI/CD integration, tooling, and threats. Published 22 October 2026 and since revised (file version 1.20); it replaces the 2025 draft "SBOM Analysis — Towards an Implementation Guide", which ENISA had put out in a [call for feedback](https://www.enisa.europa.eu/news/call-for-feedback-advancing-software-supply-chain-security-together). *Free; non-binding.*
 - [NTIA — The Minimum Elements For a Software Bill of Materials](https://www.ntia.doc.gov/report/2021/minimum-elements-software-bill-materials-sbom) - US baseline of seven SBOM data fields, widely implemented by tooling and aligned with BSI TR-03183-2; updated in 2026 by the CISA minimum elements listed above. *Free.*
 - [SPDX Specification](https://spdx.dev/specifications/) - Alternative ISO/IEC 5962:2021 SBOM format, equally accepted under prEN 40000-1-3 `[PRE-7-RQ-04]`. *Free and open.*
 
-*Generation tools (open source):*
-
-- [cdxgen](https://github.com/CycloneDX/cdxgen) - Fast multi-language CycloneDX SBOM generator with monorepo and reachability support. *Apache-2.0.*
-- [CycloneDX build plugins](https://github.com/CycloneDX) - Native build-time SBOM generators for Maven, Gradle, npm, Python, .NET, Go, Rust, and PHP. *Open-source; highest-fidelity Build SBOMs per BSI TR-03183-2.*
-- [Microsoft sbom-tool](https://github.com/microsoft/sbom-tool) - Enterprise SPDX 2.2 / 3.0 generator using Microsoft Component Detection libraries. *MIT.*
-- [OSS Review Toolkit (ORT)](https://github.com/oss-review-toolkit/ort) - End-to-end analyse-scan-report pipeline for SBOM and licence compliance, used across automotive and telecom. *Apache-2.0.*
-- [Syft](https://github.com/anchore/syft) - Multi-ecosystem SBOM generator for source, containers, and filesystems, outputting SPDX and CycloneDX. *Apache-2.0.*
-- [Tern](https://github.com/tern-tools/tern) - Deep container-layer analyser for Dockerfile-based images, hosted by the Linux Foundation. *BSD-2-Clause.*
-- [Trivy](https://github.com/aquasecurity/trivy) - Container and filesystem SBOM generator combined with a vulnerability scanner in one binary. *Apache-2.0.*
-- [Yocto Project SPDX generation](https://docs.yoctoproject.org/dev/dev-manual/sbom.html) - Native SPDX SBOM output for embedded and IoT builds using the Yocto/OpenEmbedded framework. *Open-source.*
-- [CRANE](https://github.com/cra-norm-engine/crane) - Open-source CRA compliance evidence engine that evaluates SBOMs and related artefacts against machine-readable CRA requirements and produces structured compliance evidence. *AGPL-3.0.*
-
-*Cryptographic Bill of Materials (CBOM) tools (open source):*
-
-A CBOM is a CycloneDX document describing cryptographic assets rather than software components. It does **not** satisfy `[PRE-7-RQ-01]`, which is about inventorying every software component, and none of these tools replace an SBOM generator. They address the separate question of which cryptographic algorithms a product actually uses — relevant to CRA Annex I Part I security-by-design obligations, and to the migration deadlines set by NIST IR 8547 (deprecated after 2030, disallowed after 2035) that will outlive most products now being placed on the EU market.
-
-- [CBOMkit](https://github.com/cbomkit/cbomkit) - Toolset for generating, storing and viewing CycloneDX Cryptography Bills of Materials, including a scanning service and a web viewer. *Apache-2.0.*
-- [PQC Readiness Scan](https://github.com/johnInarti/pqc-readiness-action) - GitHub Action that statically scans a repository for quantum-vulnerable cryptography and emits a CycloneDX 1.6 CBOM plus SARIF for code scanning. Being a static scan it is evidence to start from and explicitly not a proof of absence; it records its own coverage limits inside the document. *Apache-2.0.*
-- [sonar-cryptography](https://github.com/cbomkit/sonar-cryptography) - SonarQube plugin that detects cryptographic assets during static analysis and generates a CBOM from them. *Apache-2.0.*
-  
-*Validation and quality scoring:*
-
-- [bomber](https://github.com/devops-kung-fu/bomber) - SBOM vulnerability scanner with pluggable data-provider backends. *Apache-2.0.*
-- [cra-sbom-evidence](https://github.com/plusultra-tools/cra-sbom-evidence) - CRA Annex I Part II (1) preflight: scores a CycloneDX/SPDX SBOM against BSI TR-03183-2 mandatory fields and emits an Article 14 evidence bundle. *MIT.*
-- [CycloneDX CLI](https://github.com/CycloneDX/cyclonedx-cli) - Schema validation, format conversion, and SBOM merge/diff operations. *Apache-2.0.*
-- [ntia-conformance-checker](https://github.com/spdx/ntia-conformance-checker) - Automated NTIA Minimum Elements verification for SPDX SBOMs. *Apache-2.0.*
-- [sbomqs](https://github.com/interlynk-io/sbomqs) - Quality and compliance scorer with built-in profiles for BSI TR-03183-2, NTIA Minimum Elements, FSCT v3, and OpenChain Telco. *Apache-2.0.*
-- [sbom-tools](https://github.com/sbom-tool/sbom-tools) - Semantic SBOM/CBOM diff and scoring tool with CRA, NTIA, and NIST SSDF profiles plus VEX state tracking. *MIT.*
-- [SPDX Tools](https://github.com/spdx/tools) - Reference SPDX validator, converter, and model toolkit. *Apache-2.0.*
-
-*Vulnerability analysis and disclosure:*
-
-- [Cosign (sigstore)](https://github.com/sigstore/cosign) - Signs and attests SBOMs and attaches them to OCI artifacts for supply-chain integrity. *Apache-2.0.*
-- [Dependency-Track (OWASP)](https://github.com/DependencyTrack/dependency-track) - Continuous SBOM-based component analysis platform with policy engine and VEX support. *Apache-2.0.*
-- [Grype](https://github.com/anchore/grype) - CVE scanner that consumes CycloneDX and SPDX SBOMs. *Apache-2.0.*
-- [Sapper](https://github.com/Perruer/sapper) - Builds one dependency graph from the CycloneDX and SPDX SBOMs of all products and OSV advisories, and reports which products each vulnerability reaches, with actively exploited ones (CISA KEV) first and OpenVEX statements applied. Supports the vulnerability-handling requirements of Annex I Part II and triage for Art. 14 reporting of actively exploited vulnerabilities. *Apache-2.0.*
-- [Secvisogram](https://github.com/secvisogram/secvisogram) - CSAF v2.0 advisory editor mapping to prEN 40000-1-3 `[RLS-2-RQ-03-RE]`; maintained with BSI involvement. *MIT.*
-
-*Firmware and binary analysis (IoT / embedded):*
-
-- [Binwalk](https://github.com/ReFirmLabs/binwalk) - Firmware extraction and filesystem-layer analysis tool. *MIT.*
-- [EMBA](https://github.com/e-m-b-a/emba) - Automated embedded-firmware security analyser with component identification and CVE matching. *GPL-3.0.*
-- [FACT (Fraunhofer FKIE)](https://github.com/fkie-cad/FACT_core) - Firmware Analysis and Comparison Tool used by BSI and European CERTs. *GPL-3.0.*
-- [ScanCode Toolkit (nexB)](https://github.com/nexB/scancode-toolkit) - Licence and origin detection for binary and source trees. *Apache-2.0.*
-
-*Commercial SCA / SBOM platforms:*
-
-- [Ashrigg Inspect](https://ashrigg.com/inspect) - Command-line tool that writes CycloneDX and SPDX SBOMs, checks them against BSI TR-03183-2, signs them, applies VEX statements, and re-checks the SBOMs of shipped releases for new and actively exploited vulnerabilities. Relevant to the SBOM and vulnerability-handling requirements in Annex I. *Commercial.*
-- [Black Duck (Synopsys)](https://www.synopsys.com/software-integrity.html) - Binary-code fingerprinting and snippet detection, common in automotive and medical compliance programmes. *Commercial.*
-- [CRACI](https://craci.com/build-time-sboms) - Managed GitHub Actions runners that record the dependencies each build pulls in and produce a CycloneDX or SPDX SBOM per job, then track vulnerabilities in what shipped. Relevant to the SBOM and vulnerability-handling requirements in Annex I. *Commercial.*
-- [FOSSA](https://fossa.com/) - Software composition analysis combining licence compliance with SBOM generation. *Commercial.*
-- [Insignary Clarity](https://www.insignary.com/) - Binary-level fingerprinting without source-code access. *Commercial.*
-- [Mend](https://www.mend.io/) - Binary hash matching, policy engine, and vulnerability management. *Commercial.*
-- [Snyk](https://snyk.io/) - Developer-centric SCA with SBOM export and vulnerability detection. *Commercial.*
+**Tools.** Open-source and commercial tools for SBOM generation, cryptographic bills of materials, validation and quality scoring, vulnerability analysis, and firmware analysis are listed in [`TOOLS.md`](TOOLS.md).
 
 ### Coordinated Vulnerability Disclosure
 
@@ -329,15 +357,22 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 
 ## Product-Category Deep Dives (Webinars & Slides)
 
-The following webinars and events were produced by the European Standardisation Organisations (CEN, CENELEC, ETSI) and the STAN4CRA and CYBERSTAND projects. YouTube recordings are linked directly. Slide decks up to March 2026 are mirrored locally in `presentations/`; later ones are linked at their source.
+The following webinars and events were produced by the European Standardisation Organisations (CEN, CENELEC, ETSI) and the STAN4CRA and CYBERSTAND projects. YouTube recordings are linked directly. Slide decks up to March 2026 are mirrored locally in `presentations/`; later ones are linked at their source. Sessions on a single product standard are listed with that standard under [Standards & Standardisation](#standards--standardisation).
 
 ### CEN-CENELEC Horizontal Webinars
+
+Sessions on the horizontal standards. Sessions on a single product standard (smartcards, security boxes, smart meter gateways, identity management, industrial components) are listed with that standard under [Vertical Standards (CEN and CENELEC)](#vertical-standards-cen-and-cenelec).
 
 - [Webinar: Standards Supporting the Cyber Resilience Act](https://www.youtube.com/watch?v=KVr9zSZ0nUU) (CEN-CENELEC, 10 Mar 2025) - Overview of the CRA standardisation landscape covering horizontal and vertical standards under M/606. Good entry point. Slides: [`presentations/2025-03-10_webinar_cyberresilience_act.pdf`](presentations/2025-03-10_webinar_cyberresilience_act.pdf).
 - **Workshop: Cyber Resilience Act and the Horizontal Standards** (CEN-CENELEC and Danish Standards, Copenhagen, 8 Apr 2025) - Workshop on the CRA horizontal standards. *Recording URL not available;* slides: [`presentations/2025-04-08_cyber-resilience-act-and-the-horizontal-standards-workshop.pdf`](presentations/2025-04-08_cyber-resilience-act-and-the-horizontal-standards-workshop.pdf).
 - [CRA Workshop: Deep Dive on Vulnerability Handling](https://www.youtube.com/watch?v=o5bgzF8riRw) (CEN-CENELEC-ETSI, 22 Jul 2025) - Deep dive on Annex I Part II and prEN 40000-1-3 covering SBOM, CVD, security updates. Slides: [`presentations/cen-clc-jtc-13-wg-9_pt3_cra_workshop_2025-07-22.pdf`](presentations/cen-clc-jtc-13-wg-9_pt3_cra_workshop_2025-07-22.pdf).
-- [CRA Standards Unlocked: Navigating Smartcards & Secure Elements](https://www.youtube.com/watch?v=zyVaaW0bNs4) (CEN/TC 224 WG 17, 25 Jul 2025) - Introductory webinar on the vertical standard for smartcards, similar devices, and secure elements (Annex IV critical products): scope, structure of the standard, use cases, risk assessment, and compliance evaluation principles. Slides: [webinar deck](presentations/2025-07-25_webinar_cra-standards-unlocked-navigating-smartcards-secure-element-compliance-under-cra.pdf) and [rapporteur's deck](presentations/2025-07-25_ivan_tc224wg17_cra_v41_webinar.pdf).
 - [Unlocking CRA Security Controls — Preparation for Implementation](https://www.youtube.com/watch?v=br_iYoo9uak) (CEN-CENELEC, 8 Sep 2025) - Practical steps manufacturers take to meet Annex I Part I (2) security controls. Slides: [`presentations/2025-09-08_webinar_unlocking_cra_security_controls_preparation_for_une_event.pdf`](presentations/2025-09-08_webinar_unlocking_cra_security_controls_preparation_for_une_event.pdf).
+- [Deep Dive — Generic Security Requirements (prEN 40000-1-4)](https://www.youtube.com/watch?v=U0I4XVEje34) (CEN-CLC/JTC 13 WG 9, 5 Mar 2026) - The horizontal standard on generic security requirements applicable to every CRA product, and how it maps to the essential requirements. Slides: [`presentations/2026-03-05_cra_unlocked_deepdive_securitycontrols_cen-clc-jtc-13-wg-9_pt2.pdf`](presentations/2026-03-05_cra_unlocked_deepdive_securitycontrols_cen-clc-jtc-13-wg-9_pt2.pdf).
+
+<details>
+<summary>Product-specific sessions in date order, with descriptions (11)</summary>
+
+- [CRA Standards Unlocked: Navigating Smartcards & Secure Elements](https://www.youtube.com/watch?v=zyVaaW0bNs4) (CEN/TC 224 WG 17, 25 Jul 2025) - Introductory webinar on the vertical standard for smartcards, similar devices, and secure elements (Annex IV critical products): scope, structure of the standard, use cases, risk assessment, and compliance evaluation principles. Slides: [webinar deck](presentations/2025-07-25_webinar_cra-standards-unlocked-navigating-smartcards-secure-element-compliance-under-cra.pdf) and [rapporteur's deck](presentations/2025-07-25_ivan_tc224wg17_cra_v41_webinar.pdf).
 - [CRA Standards Unlocked: From EN IEC 62443 to CRA — OT Cybersecurity for Important Products Class I & II](https://www.youtube.com/watch?v=fClHoC_t44E) (CEN-CENELEC, 9 Sep 2025) - How an organisation already aligned with IEC 62443-4-1/4-2 can efficiently reach CRA compliance. Slides: [`presentations/2025-09-08_webinar_unlocking_cra_iec62443-series-for-cra.pdf`](presentations/2025-09-08_webinar_unlocking_cra_iec62443-series-for-cra.pdf).
 - [CRA Standards Unlocked: Navigating Smartcards & Secure Elements — Deep Dive](https://www.youtube.com/watch?v=_C9HGqBT6qw) (CEN/TC 224 WG 17, 13 Oct 2025) - Deep dive on the smartcard and secure-element standard (vertical category 41b): risk assessment principles, a governmental ID use case, and CRA compliance evaluation principles. Slides: [`presentations/2025-10-13_webinar_cra-standards-unlocked-navigating-smartcards-secure-element-compliance-under-cra.pdf`](presentations/2025-10-13_webinar_cra-standards-unlocked-navigating-smartcards-secure-element-compliance-under-cra.pdf). Q&A: [report](presentations/q-a_report_webinar_cra_unlocked_deep_dive_2025-10-13.pdf).
 - [CRA Standards Unlocked: Cybersecurity Requirements for Hardware Devices with Security Boxes](https://www.cencenelec.eu/news-events/events/2026/2026-01-08-cra-standards-unlocked/) (CEN/TC 224 WG 17, 8 Jan 2026) - Introductory webinar on the harmonised standard for hardware devices with security boxes (Annex IV critical product). *No recording published;* slides: [`presentations/cra-standards-unlocked-cybersecurity-requirements-for-hardware-devices-with-security-boxes.pdf`](presentations/cra-standards-unlocked-cybersecurity-requirements-for-hardware-devices-with-security-boxes.pdf). Q&A: [report](presentations/qa-report-0108.pdf).
@@ -345,12 +380,18 @@ The following webinars and events were produced by the European Standardisation 
 - [Cybersecurity Requirements for Smart Meter Gateways](https://www.youtube.com/watch?v=z4aCSxbHdOU) (CEN-CLC/JTC 13 WG 6, 23 Feb 2026) - Annex IV critical-product requirements for SMGW. Slides: [`presentations/2026-02-23_cra-standards-unlocked-cybersecurity-requirements-for-smgw_final.pdf`](presentations/2026-02-23_cra-standards-unlocked-cybersecurity-requirements-for-smgw_final.pdf). Q&A: [report](presentations/q-a_report_webinar_cra_unlocked_smart_meter_gateways_2026-02-23.pdf).
 - [Cybersecurity Requirements for Identity Management Systems](https://www.youtube.com/watch?v=mdldrP3Dq1M) (CEN/TC 224 WG 17, 25 Feb 2026) - Requirements for identity/privileged-access products (Annex III Class I). Slides: [`presentations/2026-02-25-webinar_cra-standards-unlocked-cybersecurity-requirements-for-identity-management-systems.pdf`](presentations/2026-02-25-webinar_cra-standards-unlocked-cybersecurity-requirements-for-identity-management-systems.pdf).
 - [Deep Dive — Smart Meter Gateways (Part 1)](https://www.youtube.com/watch?v=oFdbyRgf7d4) (CEN-CLC/JTC 13 WG 6, 2 Mar 2026) - Technical implementation for smart-meter gateways. Slides: [`presentations/2026-03-02_deepdive_part1-smartmeter-gateways.pdf`](presentations/2026-03-02_deepdive_part1-smartmeter-gateways.pdf).
-- [Deep Dive — Generic Security Requirements (prEN 40000-1-4)](https://www.youtube.com/watch?v=U0I4XVEje34) (CEN-CLC/JTC 13 WG 9, 5 Mar 2026) - The horizontal standard on generic security requirements applicable to every CRA product, and how it maps to the essential requirements. Slides: [`presentations/2026-03-05_cra_unlocked_deepdive_securitycontrols_cen-clc-jtc-13-wg-9_pt2.pdf`](presentations/2026-03-05_cra_unlocked_deepdive_securitycontrols_cen-clc-jtc-13-wg-9_pt2.pdf).
 - [Deep Dive — Identity Management Systems](https://www.youtube.com/watch?v=sPnvxDujEVg) (CEN/TC 224 WG 17, 18 Mar 2026) - Deeper technical analysis paired with the 25 Feb webinar. Slides: [`presentations/2026-03-18_cra_unlocked_cybersecurity_requirements_deep-dive_tc224wg17_cra.pdf`](presentations/2026-03-18_cra_unlocked_cybersecurity_requirements_deep-dive_tc224wg17_cra.pdf).
 - [CRA Standards Unlocked: Understanding ACS Technical Requirements and Compliance under EN IEC 62443](https://www.youtube.com/watch?v=95SaOfdWmHU) (CLC/TC 65X WG 3, 7 May 2026) - Webinar on the technical requirements for ACS components under the draft amendment EN IEC 62443-4-2/prAA. Slides: [PDF](https://www.cencenelec.eu/media/CEN-CENELEC/Events/Webinars/2026/2026-05-07_cra_unlocked_clc-tc65x-wg3-acs-technical-requirements.pdf).
 - [CRA Standards Unlocked — Deep Dive Session: Technical Component Requirements for ACS](https://www.stan4cra.eu/event-details/cra-standards-unlocked-deep-dive-session-technical-component-requirements-for-acs) (CLC/TC 65X WG 3, 18 May 2026) - Deep dive on the technical component requirements in EN IEC 62443-4-2/prAA and how the OT vertical standards interact with EN IEC 62443-4-1 and 4-2. *No recording or slides published at the time of writing.*
 
+</details>
+
 ### ETSI Vertical-Standard Deep Dives (STAN4CRA)
+
+The deep-dive recording and slide deck for each ETSI EN 304-6xx standard are now listed with the standard, in the table under [Vertical Standards (ETSI EN 304-6xx series)](#vertical-standards-etsi-en-304-6xx-series).
+
+<details>
+<summary>All 13 deep-dive sessions with descriptions</summary>
 
 Per-product-category deep dives produced by the STAN4CRA project for each ETSI EN 304-6xx draft.
 
@@ -367,6 +408,8 @@ Per-product-category deep dives produced by the STAN4CRA project for each ETSI E
 - [Deep Dive — EN 304-627 Routers, Modems, Switches](https://www.youtube.com/watch?v=j5ND5vv8wZc) (STAN4CRA / ETSI, 17 Dec 2025) - Internet-facing routers, modems, switches. Slides: [`presentations/Cybersecurity requirements for routers, modems intended for the connection to the internet, and switches Deep Dive Session.pdf`](presentations/Cybersecurity%20requirements%20for%20routers,%20modems%20intended%20for%20the%20connection%20to%20the%20internet,%20and%20switches%20Deep%20Dive%20Session.pdf).
 - [Deep Dive — EN 304-636 Firewalls, IDS/IPS](https://www.youtube.com/watch?v=XqSl61ud3PA) (STAN4CRA / ETSI, 22 Dec 2025) - Class II Important-product standard. Slides: [`presentations/Deep Dive Session on Firewalls.pdf`](presentations/Deep%20Dive%20Session%20on%20Firewalls.pdf).
 - [Deep Dive — Consumer IoT Vertical Standards](https://www.youtube.com/watch?v=TyEIeUX2u-M) (STAN4CRA / ETSI, 9 Feb 2026) - Smart-home devices, connected toys, wearables. Slides: [`presentations/Deep dive session Consumer IoT Vertical Standards.pdf`](presentations/Deep%20dive%20session%20Consumer%20IoT%20Vertical%20Standards.pdf).
+
+</details>
 
 ### CRA Standards Unlocked: EU Tour 2026
 
@@ -491,7 +534,7 @@ These books are **copyrighted**. Links go to publishers or neutral reference pag
 
 Contributions are welcome. Please:
 
-1. Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
+1. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Tools go in [`TOOLS.md`](TOOLS.md), not in this file.
 2. Only add **resources that are publicly available and relevant to the CRA** (regulation text, harmonised standards, official guidance, research, open-source tools, public webinars, books).
 3. **Respect copyright:** link to the official catalogue page for paid standards and published books; do **not** submit PDF uploads of copyrighted material.
 4. Follow the existing entry format: `- [Title](URL) - One or two factual sentences about the resource and its CRA relevance. *Paid/free/draft notes.*`
