@@ -527,6 +527,7 @@ These books are **copyrighted**. Links go to publishers or neutral reference pag
 - [OpenChain CRA Compliance Requirements & Checklist](https://github.com/OpenChain-Project/CRA-Compliance) - Community checklist of CRA requirements maintained by the OpenChain Project. *Free.*
 - [Understanding the EU Cyber Resilience Act (LFEL1001)](https://training.linuxfoundation.org/express-learning/understanding-the-eu-cyber-resilience-act-cra-lfel1001/) - Linux Foundation express-learning course on the CRA. *Free.*
 - [Cyber Resilience Act: a guide to the regulation (Cybersecurity Database)](https://www.cybersecuritydatabase.org/en/guides/cra/) - Free guide covering key dates, product categories, essential requirements, reporting obligations and follow-up acts, with links to the official texts. *Free.*
+- [CRA Readiness Check (GitHub Action)](https://github.com/GerardD95/cra-readiness-action) - Free, dependency-free GitHub Action that scans a repository for indicative CRA signals (vulnerability disclosure policy, SBOM, dependency update automation, security scanning, support period) and prints a score and fix list; companion [browser gap check](https://gerardd95.github.io/cra-readiness-site/) runs a 22-question self-assessment locally. Indicative only, not a conformity assessment. *MIT.*
 
 ---
 
