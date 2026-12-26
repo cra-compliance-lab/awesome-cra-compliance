@@ -59,6 +59,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 - [Binwalk](https://github.com/ReFirmLabs/binwalk) - Firmware extraction and filesystem-layer analysis tool. *MIT.*
 - [EMBA](https://github.com/e-m-b-a/emba) - Automated embedded-firmware security analyser with component identification and CVE matching. *GPL-3.0.*
 - [FACT (Fraunhofer FKIE)](https://github.com/fkie-cad/FACT_core) - Firmware Analysis and Comparison Tool used by BSI and European CERTs. *GPL-3.0.*
+- [QNX-Guard](https://github.com/Liebreich-Software/qnx-guard) - Zero-dependency Go host CLI for static security analysis of QNX OS 8.0 embedded images (`.build`, `secpol`, `QNT_STACK` ELF checksec, `slog2`) with SARIF output and rule mappings to EU CRA, ISO 26262, UNECE R155, and IEC 62443. *Apache-2.0.*
 - [ScanCode Toolkit (nexB)](https://github.com/nexB/scancode-toolkit) - Licence and origin detection for binary and source trees. *Apache-2.0.*
 
 ## Commercial SCA / SBOM Platforms
