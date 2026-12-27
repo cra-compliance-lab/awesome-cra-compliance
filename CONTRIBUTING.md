@@ -23,7 +23,7 @@ Thank you for wanting to contribute! This list aims to be the definitive communi
 ## How to submit
 
 1. Fork this repository.
-2. Add your entry to the correct section, in alphabetical order where the section uses one.
+2. Add your entry to the correct section, in alphabetical order where the section uses one. Tools (open-source or commercial) go in [`TOOLS.md`](TOOLS.md); everything else goes in `README.md`.
 3. Use the entry format below.
 4. Open a pull request with a clear title (e.g., `add EN 304-624 PKI deep-dive slides`) and explain in the description why the resource belongs on the list.
 
