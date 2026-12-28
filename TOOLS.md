@@ -70,6 +70,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 - [FOSSA](https://fossa.com/) - Software composition analysis combining licence compliance with SBOM generation. *Commercial.*
 - [Insignary Clarity](https://www.insignary.com/) - Binary-level fingerprinting without source-code access. *Commercial.*
 - [Mend](https://www.mend.io/) - Binary hash matching, policy engine, and vulnerability management. *Commercial.*
+- [Patch Horizon](https://patchhorizon.com/support-date) - Browser tool that matches the components of a CycloneDX or SPDX SBOM with published end-of-support dates and compares them with a planned support period. Relevant to the support period in Article 13(8) and its record in the technical documentation. *Commercial; the check is free and its code is MIT.*
 - [Snyk](https://snyk.io/) - Developer-centric SCA with SBOM export and vulnerability detection. *Commercial.*
 
 ---
