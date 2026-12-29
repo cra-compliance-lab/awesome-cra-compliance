@@ -53,6 +53,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 - [Grype](https://github.com/anchore/grype) - CVE scanner that consumes CycloneDX and SPDX SBOMs. *Apache-2.0.*
 - [ReARM](https://github.com/relizaio/rearm) - Governance Platform for releases, SBOMs, VeX, VDR documents with Transparency Exchange API support. *AGPL-3.0-only.*
 - [Sapper](https://github.com/Perruer/sapper) - Builds one dependency graph from the CycloneDX and SPDX SBOMs of all products and OSV advisories, and reports which products each vulnerability reaches, with actively exploited ones (CISA KEV) first and OpenVEX statements applied. Supports the vulnerability-handling requirements of Annex I Part II and triage for Art. 14 reporting of actively exploited vulnerabilities. *Apache-2.0.*
+- [SBOMPack Action](https://github.com/sbompack/sbompack-action) - Open-source Node 24 GitHub Action that parses lockfiles and CycloneDX SBOMs inside the runner with zero source upload, checks PR dependency diffs against OSV and CISA KEV advisories, flags copyleft SPDX licences, and applies OpenVEX `not_affected` statements. Supports Annex I Part II vulnerability handling and continuous SBOM transparency in pull requests. *MIT.*
 - [Secvisogram](https://github.com/secvisogram/secvisogram) - CSAF v2.0 advisory editor mapping to prEN 40000-1-3 `[RLS-2-RQ-03-RE]`; maintained with BSI involvement. *MIT.*
 
 ## Firmware and Binary Analysis (IoT / Embedded)
