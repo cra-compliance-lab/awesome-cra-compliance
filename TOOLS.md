@@ -50,6 +50,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 
 - [Cosign (sigstore)](https://github.com/sigstore/cosign) - Signs and attests SBOMs and attaches them to OCI artifacts for supply-chain integrity. *Apache-2.0.*
 - [Dependency-Track (OWASP)](https://github.com/DependencyTrack/dependency-track) - Continuous SBOM-based component analysis platform with policy engine and VEX support. *Apache-2.0.*
+- [eu-cra-sbom-guard](https://github.com/kewenzhong/eu-cra-sbom-guard) - GitHub Action that generates CycloneDX 1.5 SBOMs and RFC 9116 security.txt templates from repository manifests while correlating OSV advisories against the CISA KEV catalogue for CRA Art. 14 actively exploited vulnerability gating. *MIT.*
 - [Grype](https://github.com/anchore/grype) - CVE scanner that consumes CycloneDX and SPDX SBOMs. *Apache-2.0.*
 - [ReARM](https://github.com/relizaio/rearm) - Governance Platform for releases, SBOMs, VeX, VDR documents with Transparency Exchange API support. *AGPL-3.0-only.*
 - [Sapper](https://github.com/Perruer/sapper) - Builds one dependency graph from the CycloneDX and SPDX SBOMs of all products and OSV advisories, and reports which products each vulnerability reaches, with actively exploited ones (CISA KEV) first and OpenVEX statements applied. Supports the vulnerability-handling requirements of Annex I Part II and triage for Art. 14 reporting of actively exploited vulnerabilities. *Apache-2.0.*
@@ -67,6 +68,7 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 - [Ashrigg Inspect](https://ashrigg.com/inspect) - Command-line tool that writes CycloneDX and SPDX SBOMs, checks them against BSI TR-03183-2, signs them, applies VEX statements, and re-checks the SBOMs of shipped releases for new and actively exploited vulnerabilities. Relevant to the SBOM and vulnerability-handling requirements in Annex I. *Commercial.*
 - [Black Duck (Synopsys)](https://www.synopsys.com/software-integrity.html) - Binary-code fingerprinting and snippet detection, common in automotive and medical compliance programmes. *Commercial.*
 - [CRACI](https://craci.com/build-time-sboms) - Managed GitHub Actions runners that record the dependencies each build pulls in and produce a CycloneDX or SPDX SBOM per job, then track vulnerabilities in what shipped. Relevant to the SBOM and vulnerability-handling requirements in Annex I. *Commercial.*
+- [CRAPilot](https://crapilot.dpdns.org) - Web platform that classifies product scope under Regulation (EU) 2024/2847, archives release CycloneDX 1.5 SBOMs for 10 years, tracks CISA KEV actively exploited vulnerabilities with VEX triage, and drafts Art. 14 ENISA notifications and Annex V/VII artefacts. *Commercial.*
 - [FOSSA](https://fossa.com/) - Software composition analysis combining licence compliance with SBOM generation. *Commercial.*
 - [Insignary Clarity](https://www.insignary.com/) - Binary-level fingerprinting without source-code access. *Commercial.*
 - [Mend](https://www.mend.io/) - Binary hash matching, policy engine, and vulnerability management. *Commercial.*
