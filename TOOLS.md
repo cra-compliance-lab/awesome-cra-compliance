@@ -12,6 +12,7 @@ Listing a tool is not an endorsement, and no tool by itself makes a product comp
 - [Vulnerability Analysis and Disclosure](#vulnerability-analysis-and-disclosure)
 - [Firmware and Binary Analysis (IoT / Embedded)](#firmware-and-binary-analysis-iot--embedded)
 - [Commercial SCA / SBOM Platforms](#commercial-sca--sbom-platforms)
+- [Technical Documentation (Annex VII)](#technical-documentation-annex-vii)
 - [Contributing](#contributing)
 
 ---
@@ -71,6 +72,10 @@ A CBOM is a CycloneDX document describing cryptographic assets rather than softw
 - [Insignary Clarity](https://www.insignary.com/) - Binary-level fingerprinting without source-code access. *Commercial.*
 - [Mend](https://www.mend.io/) - Binary hash matching, policy engine, and vulnerability management. *Commercial.*
 - [Snyk](https://snyk.io/) - Developer-centric SCA with SBOM export and vulnerability detection. *Commercial.*
+
+## Technical Documentation (Annex VII)
+
+- [CRA Technical File Template](https://cvdportal.com/cra-technical-file-template) - Browser tool that gives the structure of the Annex VII technical documentation for one product as a Markdown file, with every open part marked empty. A complete worked example for a fictional mobile app is at https://cvdportal.com/cra-technical-file-example. *Free, no account. Example under CC BY 4.0. Commercial vendor.*
 
 ---
 
